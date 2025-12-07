@@ -1,0 +1,26 @@
+.title {
+  font-family: "Arial", sans-serif;
+  text-align: center;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#timer {
+  font-size: 48px;
+  font-weight: bold;
+  text-align: center;
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#warning {
+  font-size: 18px;
+  color: red;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
